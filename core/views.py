@@ -265,7 +265,7 @@ def edit_account(request):
         if not user.check_password(current_password):
             return render(request, "core/edit_account.html", {"error": "Current password is incorrect."})
         
-        # Account deletion block.
+        # User account deletion: With password confirmation and error handling. User must type 'DELETE' to confirm.
         if "delete_account" in request.POST:
             if confirmation == "DELETE":
                 user.delete()

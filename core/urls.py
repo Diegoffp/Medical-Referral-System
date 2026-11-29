@@ -2,6 +2,7 @@ from django.urls import path
 from . import views
 from django.contrib.auth import views as auth_views
 
+# Django framework url paths for browser and frontend/backend implementations.
 urlpatterns = [
     path("", views.portal, name="home"),
     path("home/", views.home, name="home_page"),
