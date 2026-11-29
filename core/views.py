@@ -217,6 +217,7 @@ def create_account(request):
         "insurance_options": insurance_options,
     })
 
+# Show one referral. Only the owning patient or staff can view it (HR-67).
 @login_required
 def view_referral(request, referral_id):
     referral = get_object_or_404(Referral, id=referral_id)
