@@ -50,6 +50,7 @@
             <span class="avatar"></span>
             {% if user.is_authenticated %}
                 {{ user.get_username }}
+                {# Logout button, shown only when logged in (HR-69) #}
                 <form method="post" action="{% url 'logout' %}">
                     {% csrf_token %}
                     <button type="submit" class="logout-btn">Log out</button>

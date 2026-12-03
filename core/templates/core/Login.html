@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{# Link to the password reset page (HR-27) #}
 {% load static %}
 {% block title %}Login{% endblock %}
 
@@ -38,6 +39,9 @@
         </form>
         <p>Not registered?
             <a href="{% url 'create_account' %}">Create an account</a>
+        </p>
+        <p>
+            <a href="{% url 'password_reset' %}"> Forgot your password?</a>
         </p>
     </div>
 {% endblock %}
